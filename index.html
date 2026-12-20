@@ -79,7 +79,9 @@ h1{font-size:clamp(2.2rem,5vw,3.7rem);line-height:1.08;margin:0 0 18px}h1 em{col
 footer{margin-top:72px;border-top:1px solid var(--bd);padding:44px 0 56px;background:var(--card)}
 footer h2{font-size:1.8rem;margin-bottom:16px}.ln{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}.ln a{border:1px solid var(--bd);background:var(--bg);border-radius:999px;padding:9px 18px;text-decoration:none;font-size:.9rem}.ln a:hover{border-color:var(--ac)}
 .lb{position:fixed;inset:0;z-index:2000;background:rgba(15,14,12,.92);display:none;flex-direction:column;align-items:center;justify-content:center;padding:64px 16px 20px}.lb.on{display:flex}
-.lb img{max-width:100%;max-height:calc(100% - 56px);object-fit:contain;background:#fff;border-radius:4px}.lb p{color:#fff;margin:12px 0 0;text-align:center;font-size:.9rem}
+.lbt{display:flex;gap:8px;margin-bottom:12px}.lbt[hidden]{display:none}.lb .lbt button{position:static;width:auto;height:auto;border-radius:999px;padding:8px 16px;font:500 .78rem var(--fm);border:1px solid #fff6;background:none;color:#fff}.lb .lbt button[aria-pressed=true]{background:var(--tl);border-color:var(--tl)}
+.bdg{display:none;position:absolute;top:26px;right:26px;z-index:2;pointer-events:none;background:var(--tl);color:#fff;font:500 .62rem var(--fm);letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:4px}.gi.pr .bdg{display:block}.gi{position:relative}
+.lb img{max-width:100%;max-height:calc(100% - 110px);object-fit:contain;background:#fff;border-radius:4px}.lb p{color:#fff;margin:12px 0 0;text-align:center;font-size:.9rem}
 .lb button{position:absolute;top:calc(env(safe-area-inset-top,0px) + 12px);right:12px;width:44px;height:44px;border-radius:50%;border:1px solid #fff6;background:#fff2;color:#fff;font-size:22px;cursor:pointer}
 @media(max-width:1000px){.pks{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:768px){.hero,.g3,.pjs,.pks,.steps,.sbg{grid-template-columns:1fr}.nl{display:none}#tt{margin-left:auto}.hero{padding-top:36px}.stamp{left:auto;right:-34px}.wide{grid-column:auto}.cta .btn{flex:1}}
@@ -136,13 +138,14 @@ footer h2{font-size:1.8rem;margin-bottom:16px}.ln{display:flex;flex-wrap:wrap;ga
 </main>
 
 <footer><div class="w"><h2>Let’s make something.</h2><div class="ln"><a href="mailto:uetim0069@gmail.com">uetim0069@gmail.com</a><a href="https://github.com/uetim0069" target="_blank" rel="noopener">GitHub</a><a href="https://x.com/Ubcharles4" target="_blank" rel="noopener">X (@Ubcharles4)</a><a href="#">LinkedIn</a><a href="#">Instagram</a><a href="#">TikTok</a></div><p class="note" style="margin:0">International payments supported via GBP/USD bank transfer via Grey or Upwork.</p></div></footer>
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Enlarged artwork" aria-hidden="true"><button type="button" id="lbx" aria-label="Close">×</button><img id="lbi" alt=""><p id="lbc"></p></div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Enlarged artwork" aria-hidden="true"><button type="button" id="lbx" aria-label="Close">×</button><div id="lbt" class="lbt" hidden><button type="button" aria-pressed="true">Final Artwork</button><button type="button" aria-pressed="false">Inkscape Vector Workspace</button></div><img id="lbi" alt=""><p id="lbc"></p></div>
 <script>
-var G=[["logos","finpulse-brand-kit","FinPulse Brand Identity","Geometric fintech mark, positive/reverse monochrome variants, HEX system &amp; typography guide."],
+var G=[["cover","character-cover-art","Crimson Edge — Cel-Shaded Artist Portrait","Sharp angular lighting planes, bold rim highlights, and high-contrast vector shading crafted in Inkscape for single/EP cover art, creator avatars, and merch.","Cover Art &amp; Character Portrait • Inkscape"],
+["logos","finpulse-brand-kit","FinPulse Brand Identity","Geometric fintech mark, positive/reverse monochrome variants, HEX system &amp; typography guide."],
 ["logos","kitsune-fox-kit","Kitsune Labs Identity","Faceted geometric fox brandmark with monochrome lockups and Space Grotesk typography for indie builders."],
-["logos","logo-grid-collection","Geometric Marks Collection","Negative-space monograms, animal marks and radial symbols engineered in Inkscape."],
+["logos","logo-grid-collection","Geometric Marks Collection","Negative-space monograms, animal marks and radial symbols engineered in Inkscape.",0,"inkscape-workspace-logos.png"],
 ["cover","asake-ep-cover","Afrobeats EP Cover Concept (Light &amp; Dark Editions)","Distressed spray-paint stencil typography and high-contrast streaming cover art for Spotify/Apple Music (3000 x 3000 px)."],
-["cover","character-cover-art","Stylized Character &amp; Single Cover Art","Bold linework and cel-shaded character scenes for music releases, podcast branding and merch."],
+["illus","editorial-travel-vector","Let’s Go — Adventure &amp; Travel Poster","Clean geometric vector illustration with warm mustard-and-emerald color harmony and custom wave sky texture, built for travel campaigns, landing page heroes, and editorial print.","Editorial &amp; Campaign Vector • Inkscape","inkscape-workspace-proof.png"],
 ["illus","editorial-fashion-vector","Textured Editorial Vector Art","Clean Inkscape shapes with warm grain shading for modern web and editorial campaigns."],
 ["illus","low-poly-hibiscus","Geometric Low-Poly Botanical Vector","Faceted floral illustration showing precision polygon control and vibrant color harmony."]];
 var F=[["all","All Work"],["logos","Logos &amp; Brand Kits"],["cover","Album &amp; Cover Art"],["illus","Storybooks &amp; Illustration"]];
@@ -158,7 +161,7 @@ var S=[["Cover Art","Single / EP Album Cover Art","£60","$75","per cover",["Cus
 ["Illustration","Children’s Book Spreads","£45","$55","per spread",["100% hand-crafted Inkscape vector art (300 DPI, KDP bleed &amp; gutter ready)","Character sheet &amp; storyboard approval. Full 24–32 page books from £450 / $550"],"Book Storybook Spreads"]];
 function $(i){return document.getElementById(i)}
 var gal=$("gal"),flt=$("flt");
-G.forEach(function(g){var f=document.createElement("figure");f.className="card gi";f.dataset.c=g[0];f.innerHTML='<button class="gz" type="button" data-t="'+g[2]+'"><span class="mat"><img src="assets/'+g[1]+'.png" alt="'+g[2]+'" loading="lazy"></span></button><figcaption><span class="mono">'+F[["logos","cover","illus"].indexOf(g[0])+1][1]+'</span><h3>'+g[2]+'</h3><p>'+g[3]+'</p></figcaption>';gal.appendChild(f)});
+G.forEach(function(g){var f=document.createElement("figure");f.className="card gi";f.dataset.c=g[0];f.innerHTML='<span class="bdg">SVG Process</span><button class="gz" type="button" data-t="'+g[2]+'"><span class="mat"><img src="assets/'+g[1]+'.png" alt="'+g[2]+'" loading="lazy"></span></button><figcaption><span class="mono">'+(g[4]||F[["logos","cover","illus"].indexOf(g[0])+1][1])+'</span><h3>'+g[2]+'</h3><p>'+g[3]+'</p></figcaption>';gal.appendChild(f);if(g[5]){var pi=new Image();pi.onload=function(){f.querySelector(".gz").dataset.p="assets/"+g[5];f.classList.add("pr")};pi.src="assets/"+g[5]}});
 F.forEach(function(x,i){var b=document.createElement("button");b.type="button";b.innerHTML=x[1];b.setAttribute("aria-pressed",i?"false":"true");b.onclick=function(){[].forEach.call(flt.children,function(y){y.setAttribute("aria-pressed",y===b?"true":"false")});[].forEach.call(gal.children,function(c){c.hidden=x[0]!=="all"&&c.dataset.c!==x[0]})};flt.appendChild(b)});
 P.forEach(function(p,i){var d=document.createElement("article");d.className="card pj"+(i==4?" wide":"");d.innerHTML='<div class="pv im-'+p[0]+'" role="img" aria-label="'+p[1]+' preview"></div><div class="pb"><span class="mono">Case 0'+(i+1)+'</span><h3>'+p[1]+'</h3><p>'+p[2]+'</p><div class="tags">'+p[3].map(function(t){return"<span>"+t+"</span>"}).join("")+'</div><div class="lk"><a class="btn p" href="'+p[4]+'" target="_blank" rel="noopener">Live</a><a class="btn" href="https://github.com/uetim0069" target="_blank" rel="noopener">GitHub</a></div></div>';$("pjs").appendChild(d)});
 $("pills").innerHTML=K.map(function(k){return"<span>"+k+"</span>"}).join("");
@@ -167,12 +170,14 @@ var T=document.documentElement,tt=$("tt");
 function setT(m){T.setAttribute("data-theme",m);tt.textContent=m==="dark"?"☀":"☾";tt.setAttribute("aria-label","Switch to "+(m==="dark"?"light":"dark")+" mode");try{localStorage.setItem("theme",m)}catch(e){}}
 var sv=null;try{sv=localStorage.getItem("theme")}catch(e){}
 setT(sv||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light"));tt.onclick=function(){setT(T.getAttribute("data-theme")==="dark"?"light":"dark")};
-var lb=$("lb"),lbi=$("lbi"),last=null;
+var lb=$("lb"),lbi=$("lbi"),last=null,fin="",pf="",lbt=$("lbt");
+function setV(v){lbi.src=v?pf:fin;[].forEach.call(lbt.children,function(x,i){x.setAttribute("aria-pressed",i===v?"true":"false")})}
+[].forEach.call(lbt.children,function(x,i){x.onclick=function(){setV(i)}});
 function shut(){lb.classList.remove("on");lb.setAttribute("aria-hidden","true");lbi.removeAttribute("src");document.body.style.overflow="";if(last)last.focus()}
 document.querySelectorAll(".gz").forEach(function(b){var im=b.querySelector("img");
 function miss(){b.classList.add("miss");b.textContent="Artwork coming soon"}
 im.addEventListener("error",miss);if(im.complete&&im.naturalWidth===0)miss();
-b.addEventListener("click",function(){if(b.classList.contains("miss"))return;last=b;lbi.src=im.currentSrc||im.src;lbi.alt=im.alt;$("lbc").textContent=b.dataset.t;lb.classList.add("on");lb.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";$("lbx").focus()})});
+b.addEventListener("click",function(){if(b.classList.contains("miss"))return;last=b;lbi.src=im.currentSrc||im.src;lbi.alt=im.alt;$("lbc").textContent=b.dataset.t;fin=lbi.src;pf=b.dataset.p||"";lbt.hidden=!pf;setV(0);lb.classList.add("on");lb.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";$("lbx").focus()})});
 $("lbx").onclick=shut;lb.onclick=function(e){if(e.target===lb)shut()};
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&lb.classList.contains("on"))shut()});
 </script>
