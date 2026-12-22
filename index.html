@@ -28,7 +28,7 @@ h1,h2,h3{font-family:var(--fd);font-weight:500;letter-spacing:-.02em;margin:0}
 /* hero */
 .hero{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:56px 0 40px}
 .print{position:relative;display:inline-block;background:#fff;padding:10px 10px 34px;border:1px solid var(--bd);box-shadow:var(--sh);transform:rotate(-2.5deg);margin:0 0 30px 6px}
-.print img{display:block;width:150px;height:150px;object-fit:cover}
+.print img{display:block;width:240px;height:240px;object-fit:cover}
 .stamp{position:absolute;left:calc(100% - 28px);bottom:14px;transform:rotate(4deg);background:var(--tl);color:#fff;font:500 .68rem var(--fm);padding:7px 11px;border-radius:6px;white-space:nowrap;box-shadow:var(--sh)}
 h1{font-size:clamp(2.2rem,5vw,3.7rem);line-height:1.08;margin:0 0 18px}h1 em{color:var(--ac)}
 .bio{color:var(--mu);max-width:32em;margin:0 0 26px;font-size:1.05rem}
@@ -95,18 +95,20 @@ footer h2{font-size:1.8rem;margin-bottom:16px}.ln{display:flex;flex-wrap:wrap;ga
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 .im-nuasa{--im:url(assets/nuasa-cover.jpg)}.im-vv{--im:url(assets/valueville-cover.jpg)}
-.soft{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:10px}.soft div{background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:22px;box-shadow:var(--sh);font:500 1.25rem var(--fd);text-align:center}
+
 .yt{display:flex;align-items:center;gap:20px;margin-top:10px}.yt img{width:96px;height:96px;border-radius:20px}.yt p{margin:0;color:var(--mu)}
 .s1 img{object-fit:contain;background:#fff}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px}.tools span{display:inline-flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:7px 16px 7px 7px;font-weight:600;font-size:.9rem}.tools img{width:36px;height:36px;border-radius:10px}
 </style>
 </head>
 <body>
 <nav class="nav"><div class="w"><a class="wm" href="#top">Charles<i>.</i></a><div class="nl"><a href="#work">Work</a><a href="#storybooks">Storybooks</a><a href="#projects">Projects</a><a href="#youtube">CipherNext</a><a href="#services">Services</a></div><button id="tt" type="button" aria-label="Switch theme"></button></div></nav>
 <main id="top" class="w">
 <header class="hero"><div>
-<div class="print"><img src="assets/portrait.jpg" alt="Portrait of Charles" width="480" height="480"><span class="stamp">Hand-Crafted Vectors &amp; Full-Stack Builds</span></div>
+<div class="print"><img src="assets/profile.jpg" alt="Portrait of Charles in silhouette with the Adobe Illustrator and Inkscape icons" width="900" height="900"><span class="stamp">Hand-Crafted Vectors &amp; Full-Stack Builds</span></div>
 <h1>Charles — <em>Creative Developer,</em> Brand Designer &amp; Vector Illustrator</h1>
 <p class="bio">Three-plus years drawing logos, cover art and picture-book spreads in Inkscape, then building the live websites and apps that carry them. Human-drawn vectors, production code, one studio.</p>
+<div class="tools"><span><img src="assets/tool-ai.jpg" alt="" width="36" height="36">Adobe Illustrator</span><span><img src="assets/tool-inkscape.jpg" alt="" width="36" height="36">Inkscape</span></div>
 <div class="cta"><a class="btn p" href="#services">Start a Project</a><a class="btn" href="#work">Explore Work</a></div></div>
 <div class="show" aria-label="Featured artwork, tap to inspect">
 <button class="gz sh s1" type="button" data-t="Wolf Character"><img src="assets/wolf-character.png" alt="Wolf character illustration"><span>Wolf Character</span></button>
@@ -120,8 +122,6 @@ footer h2{font-size:1.8rem;margin-bottom:16px}.ln{display:flex;flex-wrap:wrap;ga
 <div class="card pil"><div class="n">02</div><h3>Children’s Book &amp; Vector Illustration</h3><p>Expressive character art, editorial vectors and 300 DPI print-ready picture book spreads, 100% human-drawn, zero AI.</p></div>
 <div class="card pil"><div class="n">03</div><h3>Full-Stack &amp; Vibecoded Web Development</h3><p>React, Next.js, Node.js, HTML/CSS/JS, API integrations and fast GitHub deployments with full codebase ownership.</p></div>
 </div></section>
-
-<section class="sec" id="tools"><h2>Design software</h2><div class="soft"><div>Adobe Illustrator</div><div>Inkscape</div></div></section>
 
 <section class="sec" id="work"><span class="kick">Portfolio</span><div class="hd"><h2>Creative, Brand &amp; Cover Art</h2><span class="swipe" aria-hidden="true">Swipe →</span></div><p class="lead">Brand sheets, cover art and illustration, framed like prints. Tap any piece to zoom.</p>
 <div class="flt" id="flt" role="group" aria-label="Filter work"></div><div class="gal" id="gal"></div></section>
